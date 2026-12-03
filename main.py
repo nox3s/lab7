@@ -66,3 +66,33 @@
 # decrypted = caesar_cipher(encrypted, -3)
 # print(f"Расшифрованный: {decrypted}")
 
+# #Задание 4
+# #импорт библиотеки
+# import re
+# #Объявление функции
+# def validate_email(email: str) -> bool:
+#     #Проверяет корректность email
+#     pattern = r'^[\w\.+-]+@[\w-]+\.[\w.-]+$'
+#     return bool(re.match(pattern, email))
+# def validate_phone(phone: str) -> bool:
+#     #Проверяет корректность номера телефона
+#     pattern = r'^\+?7[\s-]?(\d{3}|\(\d{3}\))[\s-]?\d{3}[\s-]?\d{2}[\s-]?\d{2}$'
+#     return bool(re.match(pattern, phone))
+# def validate_url(url: str) -> bool:
+#     #Проверяет корректность URL
+#     pattern = r'^https?://[\w.-]+\.[a-z]{2,}(/[\w./-]*)?$'
+#     return bool(re.match(pattern, url))
+# #тесты
+# tests = [
+#     ("email", "ivan@example.com", validate_email),
+#     ("email", "invalid-email", validate_email),
+#     ("phone", "+7 123 456 78 90", validate_phone),
+#     ("phone", "123-456-7890", validate_phone),
+#     ("url", "https://www.example.com", validate_url),
+#     ("url", "ftp://invalid-url.com", validate_url)
+# ]
+
+# for type_, value, validator in tests:
+#     result = "O" if validator(value) else "X"
+#     print(f"{result} {type_}: {value}")
+
