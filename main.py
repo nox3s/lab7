@@ -96,3 +96,21 @@
 #     result = "O" if validator(value) else "X"
 #     print(f"{result} {type_}: {value}")
 
+# #Задание 5
+# #объявление массива
+# students = [
+#     ("Иван", 25, 4.5),
+#     ("Мария", 22, 4.85),
+#     ("Петр", 30, 4.2),
+#     ("Анна", 20, 4.95)
+# ]
+# #Заголовок
+# print(f"{'Имя':<10} {'Возраст':>8} {'Средний балл':>8}")
+# print("-" * 28)
+# #Данные 
+# for name, age, gpa in students:
+#     print(f"{name:<10} {age:>8} {gpa:>8.2f}")
+# #Итого
+# print("-" * 28)
+# avg_gpa = sum(s[2] for s in students) / len(students)
+# print(f"{'Средний балл:':<10} {'':>8} {avg_gpa:>8.2f}")
