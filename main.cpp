@@ -1,6 +1,6 @@
 #include <iostream>
 #include <string>
-#include <stdexcept>
+#include <stdexcept> //для обработки ошибок
 #include <windows.h>
 
 using namespace std;
